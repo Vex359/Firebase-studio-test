@@ -1,8 +1,8 @@
-
 "use client";
 
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { ArrowRight, ShieldCheck, Zap, Globe } from "lucide-react";
@@ -25,13 +25,17 @@ export function Hero() {
               ApexCloud provides high-performance, secure, and infinitely scalable cloud infrastructure designed specifically for the rigorous demands of modern enterprise workloads.
             </p>
             <div className="flex flex-col gap-4 sm:flex-row">
-              <Button size="lg" className="h-14 bg-accent px-8 text-lg font-bold hover:bg-accent/90 shadow-lg shadow-accent/20">
-                Request a Consultation
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
-              <Button size="lg" variant="outline" className="h-14 px-8 text-lg font-bold">
-                View Infrastructure
-              </Button>
+              <Link href="/consultation">
+                <Button size="lg" className="h-14 bg-accent px-8 text-lg font-bold hover:bg-accent/90 shadow-lg shadow-accent/20 w-full sm:w-auto">
+                  Request a Consultation
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </Button>
+              </Link>
+              <Link href="/#products">
+                <Button size="lg" variant="outline" className="h-14 px-8 text-lg font-bold w-full sm:w-auto">
+                  View Infrastructure
+                </Button>
+              </Link>
             </div>
             <div className="grid grid-cols-3 gap-4 pt-8 border-t border-border">
               <div className="flex items-center gap-2">

@@ -1,4 +1,3 @@
-
 "use client";
 
 import React from "react";
@@ -19,14 +18,16 @@ export function Navbar() {
           </Link>
         </div>
         <div className="hidden md:flex items-center space-x-8">
-          <Link href="#products" className="text-sm font-medium hover:text-primary transition-colors">Products</Link>
-          <Link href="#testimonials" className="text-sm font-medium hover:text-primary transition-colors">Customers</Link>
-          <Link href="#" className="text-sm font-medium hover:text-primary transition-colors">Pricing</Link>
-          <Link href="#" className="text-sm font-medium hover:text-primary transition-colors">Resources</Link>
+          <Link href="/#products" className="text-sm font-medium hover:text-primary transition-colors">Products</Link>
+          <Link href="/#testimonials" className="text-sm font-medium hover:text-primary transition-colors">Customers</Link>
+          <Link href="/pricing" className="text-sm font-medium hover:text-primary transition-colors">Pricing</Link>
+          <Link href="/resources" className="text-sm font-medium hover:text-primary transition-colors">Resources</Link>
         </div>
         <div className="flex items-center gap-4">
           <Button variant="ghost" className="hidden sm:inline-flex">Log In</Button>
-          <Button variant="default" className="bg-primary text-white hover:bg-primary/90">Get Started</Button>
+          <Link href="/consultation">
+            <Button variant="default" className="bg-primary text-white hover:bg-primary/90">Get Started</Button>
+          </Link>
         </div>
       </div>
     </nav>
