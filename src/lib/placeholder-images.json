@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "Enterprise cloud infrastructure visualization",
+      "imageUrl": "https://images.unsplash.com/photo-1744868562210-fffb7fa882d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjbG91ZCUyMGNvbXB1dGluZyUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzcxNzc3ODI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cloud computing technology"
+    },
+    {
+      "id": "logo-techcorp",
+      "description": "TechCorp Company Logo",
+      "imageUrl": "https://images.unsplash.com/photo-1676870421337-2b9c65190264?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb3Jwb3JhdGUlMjBsb2dvfGVufDB8fHx8MTc3MTY5ODA4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corporate logo"
+    },
+    {
+      "id": "logo-global",
+      "description": "Global Logistics Logo",
+      "imageUrl": "https://images.unsplash.com/photo-1657885428127-38a40be4e232?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxidXNpbmVzcyUyMGxvZ298ZW58MHx8fHwxNzcxNzQzNDgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business logo"
+    },
+    {
+      "id": "logo-finsafe",
+      "description": "FinSafe Financial Logo",
+      "imageUrl": "https://images.unsplash.com/photo-1761383224726-67e375a6fd88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmaW5hbmNlJTIwbG9nb3xlbnwwfHx8fDE3NzE3Nzc4MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "finance logo"
+    },
+    {
+      "id": "logo-ecostream",
+      "description": "EcoStream Sustainability Logo",
+      "imageUrl": "https://images.unsplash.com/photo-1762330918172-e19bcb6a7172?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWNoJTIwbG9nb3xlbnwwfHx8fDE3NzE2ODE5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech logo"
+    }
+  ]
 }
