@@ -27,19 +27,19 @@ export function Footer() {
           <div>
             <h3 className="mb-4 font-bold">Products</h3>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><Link href="#" className="hover:text-primary">Compute Engine</Link></li>
-              <li><Link href="#" className="hover:text-primary">Global Storage</Link></li>
-              <li><Link href="#" className="hover:text-primary">Managed Databases</Link></li>
-              <li><Link href="#" className="hover:text-primary">AI & Analytics</Link></li>
+              <li><Link href="/#products" className="hover:text-primary">Compute Engine</Link></li>
+              <li><Link href="/#products" className="hover:text-primary">Global Storage</Link></li>
+              <li><Link href="/#products" className="hover:text-primary">Managed Databases</Link></li>
+              <li><Link href="/#products" className="hover:text-primary">AI & Analytics</Link></li>
             </ul>
           </div>
           <div>
             <h3 className="mb-4 font-bold">Resources</h3>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><Link href="#" className="hover:text-primary">Documentation</Link></li>
-              <li><Link href="#" className="hover:text-primary">API Reference</Link></li>
-              <li><Link href="#" className="hover:text-primary">Pricing Calculator</Link></li>
-              <li><Link href="#" className="hover:text-primary">Case Studies</Link></li>
+              <li><Link href="/resources" className="hover:text-primary">Documentation</Link></li>
+              <li><Link href="/resources" className="hover:text-primary">API Reference</Link></li>
+              <li><Link href="/pricing" className="hover:text-primary">Pricing Calculator</Link></li>
+              <li><Link href="/resources" className="hover:text-primary">Case Studies</Link></li>
             </ul>
           </div>
           <div>
